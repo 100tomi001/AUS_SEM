@@ -1,0 +1,15 @@
+﻿  main.cpp
+C:\Users\tomas\OneDrive\Počítač\AUS-2025\AUS-VS2022 (2)\AUS-VS2022\Semestralka_AUS_Simkanin\Uroven2.h(314,24): warning C4566: character represented by universal-character-name '\u2264' cannot be represented in the current code page (1250)
+  (compiling source file 'main.cpp')
+  
+C:\Users\tomas\OneDrive\Počítač\AUS-2025\AUS-VS2022 (2)\AUS-VS2022\Semestralka_AUS_Simkanin\Uroven2.h(315,24): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1250)
+  (compiling source file 'main.cpp')
+  
+  TypUzemia.h
+  Uroven1.h
+  Uroven3.h
+  Generating Code...
+  Uroven2.h
+C:\Users\tomas\OneDrive\Počítač\AUS-2025\AUS-VS2022 (2)\AUS-VS2022\Semestralka_AUS_Simkanin\Uroven2.h(314,24): warning C4566: character represented by universal-character-name '\u2264' cannot be represented in the current code page (1250)
+C:\Users\tomas\OneDrive\Počítač\AUS-2025\AUS-VS2022 (2)\AUS-VS2022\Semestralka_AUS_Simkanin\Uroven2.h(315,24): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1250)
+  Semestralka_AUS_Simkanin.vcxproj -> C:\Users\tomas\OneDrive\Počítač\AUS-2025\AUS-VS2022 (2)\AUS-VS2022\x64\Debug\Semestralka_AUS_Simkanin.exe
